@@ -1,6 +1,3 @@
-#!/bin/bash
-# Dung trong tests/: sudo ./run_all.sh [-s giay_stress] [-c "4096 256 64"] [-o ten_log]
-# Thoat 0 khi tat ca deu dat.
 cd "$(dirname "$0")" || exit 2
 STRESS=60; CAPS="4096 256 64"; NAME=$(date +%Y%m%d-%H%M%S)
 while getopts "s:c:o:" o; do

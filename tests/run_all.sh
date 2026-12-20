@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 cd "$(dirname "$0")" || exit 2
 STRESS=60; CAPS="4096 256 64"; NAME=$(date +%Y%m%d-%H%M%S)
 while getopts "s:c:o:" o; do

@@ -1,0 +1,30 @@
+# ./t_basic: capacity=4096 stress_secs=20 cpus=4
+ok - T01a fifo_va_xoa_sau_khi_doc (169 ms)
+ok - T01b wraparound (167 ms)
+ok - T04 partial_write (151 ms)
+ok - T12 lseek_espipe (168 ms)
+ok - T13 hai_thiet_bi_doc_lap (622 ms)
+    FAIL t_basic.c:111: check_pat(buf, off, n) (errno=11 Resource temporarily unavailable)
+not ok - T15 ghi_luong_lon_dung_thu_tu (732 ms)
+# ./t_block: capacity=4096 stress_secs=20 cpus=4
+ok - T02 read_ngu_den_khi_co_du_lieu (533 ms)
+ok - T03 eof_khi_het_writer (373 ms)
+ok - T05 write_ngu_khi_day (534 ms)
+ok - T07 nonblock_eagain (174 ms)
+ok - T08 signal_eintr_va_restart (3119 ms)
+# ./t_atomic: capacity=4096 stress_secs=20 cpus=4
+ok - T06a atomic_chan_du_64_byte (1598 ms)
+ok - T06b atomic_nonblock_khong_ghi_dang_do (229 ms)
+    TIMEOUT sau 40 s (nghi ngo deadlock / mat wakeup)
+not ok - T06c nhieu_writer_khong_xen_ke (84544 ms)
+# ./t_fault: capacity=4096 stress_secs=20 cpus=4
+ok - T09 efault_buffer_khong_doi (131 ms)
+# ./t_poll: capacity=4096 stress_secs=20 cpus=4
+ok - T10 poll_doc_ghi_va_danh_thuc (738 ms)
+# ./t_stress: capacity=4096 stress_secs=20 cpus=4
+    FAIL t_stress.c:94: lost == 0 && n_dup == 0 && n_bad == 0 && n_short == 0 && n_order == 0 && phantom == 0 (errno=11 Resource temporarily unavailable)
+not ok - T14a stress_4w4r_ban_ghi_32_byte (22909 ms)
+    TIMEOUT sau 110 s (nghi ngo deadlock / mat wakeup)
+not ok - T14b stress_4w1r_do_dai_thay_doi (246071 ms)
+ok - T11c rmmod bi tu choi khi con file mo (Module in use)
+ok - T11d sau rmmod khong con module/major/node/sysfs

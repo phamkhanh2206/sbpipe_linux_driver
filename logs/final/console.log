@@ -1,0 +1,112 @@
+date:   Sun Dec 20 01:00:57 PM UTC 2026
+kernel: 7.0.0-48-generic x86_64
+cpus:   4
+gcc:    gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+debug:  
+# --- capacity khong hop le ---
+ok - T11a insmod capacity=32 bi tu choi
+ok - T11b insmod loi khong de lai tai nguyen
+# --- capacity=4096, stress=60s ---
+# ./t_basic: capacity=4096 stress_secs=60 cpus=4
+ok - T01a fifo_va_xoa_sau_khi_doc (111 ms)
+ok - T01b wraparound (119 ms)
+ok - T04 partial_write (112 ms)
+ok - T12 lseek_espipe (135 ms)
+ok - T13 hai_thiet_bi_doc_lap (1055 ms)
+ok - T15 ghi_luong_lon_dung_thu_tu (716 ms)
+ok - t_basic (capacity=4096)
+# ./t_block: capacity=4096 stress_secs=60 cpus=4
+ok - T02 read_ngu_den_khi_co_du_lieu (649 ms)
+ok - T03 eof_khi_het_writer (741 ms)
+ok - T05 write_ngu_khi_day (1009 ms)
+ok - T07 nonblock_eagain (105 ms)
+ok - T08 signal_eintr_va_restart (3188 ms)
+ok - t_block (capacity=4096)
+# ./t_atomic: capacity=4096 stress_secs=60 cpus=4
+ok - T06a atomic_chan_du_64_byte (1944 ms)
+ok - T06b atomic_nonblock_khong_ghi_dang_do (104 ms)
+ok - T06c nhieu_writer_khong_xen_ke (5072 ms)
+ok - t_atomic (capacity=4096)
+# ./t_fault: capacity=4096 stress_secs=60 cpus=4
+ok - T09 efault_buffer_khong_doi (139 ms)
+ok - t_fault (capacity=4096)
+# ./t_poll: capacity=4096 stress_secs=60 cpus=4
+ok - T10 poll_doc_ghi_va_danh_thuc (655 ms)
+ok - t_poll (capacity=4096)
+# ./t_stress: capacity=4096 stress_secs=60 cpus=4
+ok - T14a stress_4w4r_ban_ghi_32_byte (60883 ms)
+ok - T14b stress_4w1r_do_dai_thay_doi (30466 ms)
+ok - t_stress (capacity=4096)
+ok - T11c rmmod bi tu choi khi con file mo (Module in use)
+ok - T11d sau rmmod khong con module/major/node/sysfs
+ok - T16 dmesg sach (capacity=4096)
+# --- capacity=256, stress=20s ---
+# ./t_basic: capacity=256 stress_secs=20 cpus=4
+ok - T01a fifo_va_xoa_sau_khi_doc (240 ms)
+ok - T01b wraparound # SKIP (capacity < 1024)
+ok - T04 partial_write (3 ms)
+ok - T12 lseek_espipe (165 ms)
+ok - T13 hai_thiet_bi_doc_lap (632 ms)
+ok - T15 ghi_luong_lon_dung_thu_tu (2431 ms)
+ok - t_basic (capacity=256)
+# ./t_block: capacity=256 stress_secs=20 cpus=4
+ok - T02 read_ngu_den_khi_co_du_lieu (334 ms)
+ok - T03 eof_khi_het_writer (515 ms)
+ok - T05 write_ngu_khi_day (1127 ms)
+ok - T07 nonblock_eagain (103 ms)
+ok - T08 signal_eintr_va_restart (3287 ms)
+ok - t_block (capacity=256)
+# ./t_atomic: capacity=256 stress_secs=20 cpus=4
+ok - T06a atomic_chan_du_64_byte (2779 ms)
+ok - T06b atomic_nonblock_khong_ghi_dang_do (140 ms)
+ok - T06c nhieu_writer_khong_xen_ke (5107 ms)
+ok - t_atomic (capacity=256)
+# ./t_fault: capacity=256 stress_secs=20 cpus=4
+ok - T09 efault_buffer_khong_doi (159 ms)
+ok - t_fault (capacity=256)
+# ./t_poll: capacity=256 stress_secs=20 cpus=4
+ok - T10 poll_doc_ghi_va_danh_thuc (1037 ms)
+ok - t_poll (capacity=256)
+# ./t_stress: capacity=256 stress_secs=20 cpus=4
+ok - T14a stress_4w4r_ban_ghi_32_byte (20832 ms)
+ok - T14b stress_4w1r_do_dai_thay_doi (10031 ms)
+ok - t_stress (capacity=256)
+ok - T11c rmmod bi tu choi khi con file mo (Module in use)
+ok - T11d sau rmmod khong con module/major/node/sysfs
+ok - T16 dmesg sach (capacity=256)
+# --- capacity=64, stress=20s ---
+# ./t_basic: capacity=64 stress_secs=20 cpus=4
+ok - T01a fifo_va_xoa_sau_khi_doc (462 ms)
+ok - T01b wraparound # SKIP (capacity < 1024)
+ok - T04 partial_write # SKIP (capacity < 256)
+ok - T12 lseek_espipe (280 ms)
+ok - T13 hai_thiet_bi_doc_lap (580 ms)
+ok - T15 ghi_luong_lon_dung_thu_tu (3047 ms)
+ok - t_basic (capacity=64)
+# ./t_block: capacity=64 stress_secs=20 cpus=4
+ok - T02 read_ngu_den_khi_co_du_lieu (1304 ms)
+ok - T03 eof_khi_het_writer (589 ms)
+ok - T05 write_ngu_khi_day (1372 ms)
+ok - T07 nonblock_eagain (185 ms)
+ok - T08 signal_eintr_va_restart (4059 ms)
+ok - t_block (capacity=64)
+# ./t_atomic: capacity=64 stress_secs=20 cpus=4
+ok - T06a atomic_chan_du_64_byte (1959 ms)
+ok - T06b atomic_nonblock_khong_ghi_dang_do # SKIP (capacity < 128)
+ok - T06c nhieu_writer_khong_xen_ke (5032 ms)
+ok - t_atomic (capacity=64)
+# ./t_fault: capacity=64 stress_secs=20 cpus=4
+ok - T09 efault_buffer_khong_doi # SKIP (capacity < 128)
+ok - t_fault (capacity=64)
+# ./t_poll: capacity=64 stress_secs=20 cpus=4
+ok - T10 poll_doc_ghi_va_danh_thuc (2459 ms)
+ok - t_poll (capacity=64)
+# ./t_stress: capacity=64 stress_secs=20 cpus=4
+ok - T14a stress_4w4r_ban_ghi_32_byte (20473 ms)
+ok - T14b stress_4w1r_do_dai_thay_doi (10033 ms)
+ok - t_stress (capacity=64)
+ok - T11c rmmod bi tu choi khi con file mo (Module in use)
+ok - T11d sau rmmod khong con module/major/node/sysfs
+ok - T16 dmesg sach (capacity=64)
+# log luu tai ../logs/final
+# TAT CA DAT

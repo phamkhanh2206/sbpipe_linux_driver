@@ -1,0 +1,26 @@
+# ./t_basic: capacity=4096 stress_secs=20 cpus=4
+ok - T01a fifo_va_xoa_sau_khi_doc (190 ms)
+ok - T01b wraparound (117 ms)
+ok - T04 partial_write (115 ms)
+ok - T12 lseek_espipe (166 ms)
+ok - T13 hai_thiet_bi_doc_lap (963 ms)
+ok - T15 ghi_luong_lon_dung_thu_tu (1353 ms)
+# ./t_block: capacity=4096 stress_secs=20 cpus=4
+ok - T02 read_ngu_den_khi_co_du_lieu (697 ms)
+ok - T03 eof_khi_het_writer (341 ms)
+ok - T05 write_ngu_khi_day (1255 ms)
+ok - T07 nonblock_eagain (2122 ms)
+ok - T08 signal_eintr_va_restart (3439 ms)
+# ./t_atomic: capacity=4096 stress_secs=20 cpus=4
+ok - T06a atomic_chan_du_64_byte (1694 ms)
+ok - T06b atomic_nonblock_khong_ghi_dang_do (224 ms)
+ok - T06c nhieu_writer_khong_xen_ke (5067 ms)
+# ./t_fault: capacity=4096 stress_secs=20 cpus=4
+ok - T09 efault_buffer_khong_doi (218 ms)
+# ./t_poll: capacity=4096 stress_secs=20 cpus=4
+ok - T10 poll_doc_ghi_va_danh_thuc (1000 ms)
+# ./t_stress: capacity=4096 stress_secs=20 cpus=4
+ok - T14a stress_4w4r_ban_ghi_32_byte (20650 ms)
+ok - T14b stress_4w1r_do_dai_thay_doi (10034 ms)
+ok - T11c rmmod bi tu choi khi con file mo (Module in use)
+ok - T11d sau rmmod khong con module/major/node/sysfs

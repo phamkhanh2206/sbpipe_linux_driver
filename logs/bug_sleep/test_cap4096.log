@@ -1,0 +1,34 @@
+# ./t_basic: capacity=4096 stress_secs=20 cpus=4
+ok - T01a fifo_va_xoa_sau_khi_doc (130 ms)
+ok - T01b wraparound (105 ms)
+ok - T04 partial_write (108 ms)
+ok - T12 lseek_espipe (136 ms)
+    TIMEOUT sau 20 s (nghi ngo deadlock / mat wakeup)
+not ok - T13 hai_thiet_bi_doc_lap (37015 ms)
+    TIMEOUT sau 60 s (nghi ngo deadlock / mat wakeup)
+not ok - T15 ghi_luong_lon_dung_thu_tu (140238 ms)
+# ./t_block: capacity=4096 stress_secs=20 cpus=4
+    TIMEOUT sau 20 s (nghi ngo deadlock / mat wakeup)
+not ok - T02 read_ngu_den_khi_co_du_lieu (36688 ms)
+    TIMEOUT sau 20 s (nghi ngo deadlock / mat wakeup)
+not ok - T03 eof_khi_het_writer (43703 ms)
+ok - T05 write_ngu_khi_day (1157 ms)
+ok - T07 nonblock_eagain (226 ms)
+    TIMEOUT sau 30 s (nghi ngo deadlock / mat wakeup)
+not ok - T08 signal_eintr_va_restart (65040 ms)
+# ./t_atomic: capacity=4096 stress_secs=20 cpus=4
+ok - T06a atomic_chan_du_64_byte (2207 ms)
+ok - T06b atomic_nonblock_khong_ghi_dang_do (103 ms)
+    TIMEOUT sau 40 s (nghi ngo deadlock / mat wakeup)
+not ok - T06c nhieu_writer_khong_xen_ke (119246 ms)
+# ./t_fault: capacity=4096 stress_secs=20 cpus=4
+ok - T09 efault_buffer_khong_doi (375 ms)
+# ./t_poll: capacity=4096 stress_secs=20 cpus=4
+ok - T10 poll_doc_ghi_va_danh_thuc (1418 ms)
+# ./t_stress: capacity=4096 stress_secs=20 cpus=4
+    TIMEOUT sau 110 s (nghi ngo deadlock / mat wakeup)
+not ok - T14a stress_4w4r_ban_ghi_32_byte (230718 ms)
+    TIMEOUT sau 110 s (nghi ngo deadlock / mat wakeup)
+not ok - T14b stress_4w1r_do_dai_thay_doi (317675 ms)
+ok - T11c rmmod bi tu choi khi con file mo (Module in use)
+ok - T11d sau rmmod khong con module/major/node/sysfs

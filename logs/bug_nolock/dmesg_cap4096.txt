@@ -1,0 +1,3 @@
+[ 7199.345481] sbpipe: loaded, major=239, capacity=4096
+[ 7555.228135] hrtimer: interrupt took 5437273 ns
+[ 7555.291650] sbpipe: unloaded

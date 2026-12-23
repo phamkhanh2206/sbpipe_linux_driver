@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 cd "$(dirname "$0")/.." || exit 2
 for V in nolock sleep; do
 	echo "===== ban loi: $V ====="
